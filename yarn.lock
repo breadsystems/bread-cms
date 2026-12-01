@@ -4523,12 +4523,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tiptap/core@npm:^2.4.0":
-  version: 2.4.0
-  resolution: "@tiptap/core@npm:2.4.0"
+"@tiptap/core@npm:^2.27.3":
+  version: 2.27.3
+  resolution: "@tiptap/core@npm:2.27.3"
   peerDependencies:
-    "@tiptap/pm": ^2.0.0
-  checksum: 10c0/ed5a842209b6ca3623940d522a7847e7a6d5776a04826225a8d7fbbac0e6260118aa0987c373bd7398e42575f2c2c264ebb1386632c3737e4aff0ba9f231fc5e
+    "@tiptap/pm": ^2.7.0
+  checksum: 10c0/68c948d27c6013ce1cd5e00706b479039024ac7c07c8d2f0887a06c70a7b70bd60a9fb7a8bb59d09921659d9a3c7637bb6eb362e497f2cbc33f6265f9e84869f
   languageName: node
   linkType: hard
 
@@ -10666,7 +10666,7 @@ __metadata:
     "@storybook/react": "npm:^8.1.6"
     "@storybook/react-vite": "npm:^8.1.6"
     "@storybook/test": "npm:^8.1.6"
-    "@tiptap/core": "npm:^2.4.0"
+    "@tiptap/core": "npm:^2.27.3"
     "@tiptap/extension-blockquote": "npm:^2.4.0"
     "@tiptap/extension-bold": "npm:^2.4.0"
     "@tiptap/extension-bubble-menu": "npm:^2.4.0"
