@@ -75,10 +75,12 @@
   [{:keys [from to code]}
    {:keys [config hook i18n ring/scheme ring/server-name ring/server-port]}]
   (let [from (or from (:email/smtp-from-email config))
+        base-uri (:site/uri config (format* "%s://%s%s%s"
+                                            (name scheme) server-name
+                                            (when server-port (str ":" server-port))))
         link-uri
-        (format* "%s://%s%s%s?code=%s&email=%s"
-                 (name scheme) server-name (when server-port (str ":" server-port))
-                 (:email/confirm-uri config)
+        (format* "%s?code=%s&email=%s"
+                 base-uri (:email/confirm-uri config)
                  (URLEncoder/encode code) (URLEncoder/encode to))
         site-name (or (:site/name config) server-name)
         subject (format* (:email/confirmation-email-subject i18n) site-name)
